@@ -4,7 +4,7 @@ const detail=express.Router();
 const path=require('path');
 const fs=require('fs');
 
-// let arr=[];
+
 const creatpath=path.join(__dirname,'../','/data','basir.json');
 detail.get('/detail/:id',(req,res)=> {
   const id=req.params.id;
