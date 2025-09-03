@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <h1><header>WELCOME THIS is the fouvarite page  </header></h1> <br> 
+  
+  <ul>
+    <% arr.forEach( item =>{ %>
+    <div  style="background-color: rgb(144, 144, 232); height: 200px; width: 300px; border-radius: 10px;">
+      Name : <li><%= item.name1 %> </li> <br> <br>
+      password : <li><%= item.password %></li> <br> <br> <br><br>
+      <button><a href="/delete1/<%= item.id %>">DELETE</a></button>
+    </div><br> <br> <br>
+   <%  }) %>
+    
+  </ul>
+  
+</body>
+</html>

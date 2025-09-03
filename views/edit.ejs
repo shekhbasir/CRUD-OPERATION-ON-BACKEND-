@@ -1,0 +1,42 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Item</title>
+</head>
+<body>
+  <h2>Edit Item</h2>
+  <form action="/edit/<%= item.id %>" method="POST">
+    <label>Name:</label>
+    <input type="text" name="name1" value="<%= item.name1 %>" required><br><br>
+
+    <label>Password:</label>
+    <input type="text" name="password" value="<%= item.password %>" required><br><br>
+
+    <button type="submit">Save Changes</button>
+  </form>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <header><h3>hey Welcome to Edit</h3></header>
+   <br> <br> <br>
+   <form action="/editval/:<%= item.id %>" method="POST">
+    <label >Name :</label>
+    <input type="text" name="name1" value="<%= item.name1 %>" required><br> <br>
+    <label for="">PassWord :</label>
+    <input type="text" value="<%= item.name1 %>" required> <br> <br>
+    <input type="submit" value="SAVE CHANGE ">
+
+   </form>
+  
+</body>
+</html>

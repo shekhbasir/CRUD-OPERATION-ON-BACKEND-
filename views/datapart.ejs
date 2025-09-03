@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <h1><header>WELCOME THIS IS THE CODE FOR FORM </header></h1> <br> 
+  <header><h1><button><a href="/favourite">GO TO FAVOURITE PAGE</a></button></h1></header><br> <br>
+  <ul>
+    <% arr.forEach( item =>{ %>
+    <div  style="background-color: rgb(144, 144, 232); height: 200px; width: 300px; border-radius: 10px;">
+      Name : <li><%= item.name1 %> </li> <br> <br>
+      password : <li><%= item.password %></li> <br> <br> <br>
+      <button><a href="/detail/<%= item.id%>">DETAIL"S</a></button>
+      <button><a href="/fav/<%= item.id %>">ADD TO FAV</a></button>
+        <button><a href="/edit/<%= item.id %>">EDIT</a></button>
+    </div><br> <br> <br>
+   <%  }) %>
+    
+  </ul>
+  
+</body>
+</html>
